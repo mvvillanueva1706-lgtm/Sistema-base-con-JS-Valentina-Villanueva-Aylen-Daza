@@ -1,0 +1,11 @@
+dudas sobre el material:
+
+- los arrays
+- el this 
+- el encapsulamiento
+- los prototipos
+
+dudas del codigo:
+el codigo esta imcompleto. La idea era que una vez escrito los datos del contacto, este se agregaria en una lista abajo,
+pero cuando presiono el boton de "crear contacto" no sucede nada. Supusimos que el problema esta en la funcion "CrearContacto" del JS, 
+tenemos entendido que "document.getElementById" solo lee y no ejecuta nada, pero no sabemos que poner para que los datos ingresados sean enlistados.
